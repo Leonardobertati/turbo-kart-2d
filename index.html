@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turbo Kart 2D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell" aria-label="Turbo Kart 2D">
+    <canvas id="gameCanvas" width="1280" height="720" aria-label="Pista do jogo Turbo Kart 2D"></canvas>
+
+    <section id="startScreen" class="screen overlay is-visible">
+      <div class="panel hero-panel">
+        <p class="eyebrow">Arcade Top-Down Racer</p>
+        <h1>Turbo Kart 2D</h1>
+        <p class="lead">Derrape nas curvas, use as faixas de turbo e vença os karts rivais em uma corrida frenética.</p>
+        <div class="controls-card">
+          <span><kbd>ESPAÇO</kbd> acelerar</span>
+          <span><kbd>←</kbd><kbd>→</kbd> virar</span>
+        </div>
+        <button id="playButton" class="primary-button" type="button">Jogar</button>
+      </div>
+    </section>
+
+    <section id="endScreen" class="screen overlay">
+      <div class="panel result-panel">
+        <p id="resultKicker" class="eyebrow">Fim de corrida</p>
+        <h2 id="resultTitle">Vitória!</h2>
+        <p id="resultMessage" class="lead">Você dominou a pista.</p>
+        <button id="restartButton" class="primary-button" type="button">Reiniciar</button>
+      </div>
+    </section>
+
+    <aside id="hud" class="hud" aria-label="Informações da corrida">
+      <div class="hud-card"><strong id="positionText">1º</strong><span>posição</span></div>
+      <div class="hud-card"><strong id="speedText">0</strong><span>km/h</span></div>
+      <div class="hud-card"><strong id="lapText">1/3</strong><span>volta</span></div>
+      <div class="hud-card"><strong id="timerText">00:00.0</strong><span>tempo</span></div>
+      <div class="turbo-meter" aria-label="Indicador de turbo"><span id="turboFill"></span><em>turbo</em></div>
+    </aside>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
